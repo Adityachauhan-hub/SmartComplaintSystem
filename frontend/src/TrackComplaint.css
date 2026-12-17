@@ -1,0 +1,291 @@
+
+.track-page {
+  min-height: 100vh;
+  padding: 55px 20px;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #e5f1ff, #f7faff, #dcecff);
+}
+
+.track-container {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.track-heading {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.track-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #0878df, #1646a0);
+  font-size: 28px;
+  box-shadow: 0 7px 18px rgba(20, 90, 170, 0.2);
+}
+
+.track-heading h1 {
+  color: #174a85;
+  font-size: 34px;
+  margin: 0 0 10px;
+}
+
+.track-heading p {
+  color: #718096;
+  font-size: 16px;
+}
+
+.track-search-card,
+.complaint-result {
+  padding: 30px;
+  background: white;
+  border: 1px solid #dce9f8;
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(30, 75, 130, 0.09);
+}
+
+.track-search-card {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.track-search-card h3 {
+  color: #24476b;
+  margin: 0 0 8px;
+}
+
+.track-search-card p {
+  color: #718096;
+  margin-bottom: 20px;
+}
+
+.track-search-card form {
+  display: flex;
+  gap: 12px;
+}
+
+.track-search-card input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #cbdcf0;
+  border-radius: 11px;
+  outline: none;
+  background: #f8fbff;
+}
+
+.track-search-card input:focus {
+  border-color: #2681dc;
+  box-shadow: 0 0 0 3px rgba(38, 129, 220, 0.12);
+}
+
+.track-search-card button {
+  padding: 13px 20px;
+  border: none;
+  border-radius: 11px;
+  background: linear-gradient(120deg, #0878df, #1646a0);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.track-search-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(20, 90, 170, 0.2);
+}
+
+.track-search-card button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.track-error {
+  margin-top: 15px;
+  padding: 12px;
+  color: #b91c1c;
+  background: #fee2e2;
+  border-radius: 9px;
+}
+
+.complaint-result {
+  margin-top: 30px;
+}
+
+.result-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #e5edf7;
+}
+
+.result-heading h2 {
+  color: #174a85;
+  margin: 0 0 7px;
+}
+
+.result-heading p {
+  color: #718096;
+  margin: 0;
+}
+
+.status-badge {
+  padding: 9px 17px;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.status-resolved {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.status-progress {
+  color: #1d4ed8;
+  background: #dbeafe;
+}
+
+.status-review {
+  color: #92400e;
+  background: #fef3c7;
+}
+
+.status-pending {
+  color: #9a3412;
+  background: #ffedd5;
+}
+
+.complaint-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 23px;
+}
+
+.info-box {
+  padding: 17px;
+  background: #f5f9ff;
+  border: 1px solid #e0ebf8;
+  border-radius: 13px;
+  min-width: 0;
+}
+
+.info-box span {
+  display: block;
+  color: #718096;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.info-box strong {
+  color: #24476b;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.complaint-photo-card {
+  margin-top: 25px;
+  padding: 20px;
+  background: #f5f9ff;
+  border-radius: 15px;
+  border: 1px solid #e0ebf8;
+}
+
+.complaint-photo-card h3 {
+  color: #174a85;
+  margin-top: 0;
+}
+
+.complaint-photo-card img {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  max-height: 350px;
+  object-fit: cover;
+  border-radius: 13px;
+  margin: 15px auto 0;
+  box-shadow: 0 5px 16px rgba(30, 75, 130, 0.12);
+}
+
+.track-help {
+  max-width: 650px;
+  margin: 25px auto 0;
+  padding: 15px;
+  text-align: center;
+  color: #55708f;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid #dce9f8;
+  border-radius: 12px;
+}
+
+.track-help span {
+  margin-right: 7px;
+}
+
+.track-decoration {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(66, 153, 225, 0.10);
+}
+
+.track-decoration-one {
+  width: 300px;
+  height: 300px;
+  top: -100px;
+  left: -100px;
+}
+
+.track-decoration-two {
+  width: 350px;
+  height: 350px;
+  bottom: -130px;
+  right: -100px;
+}
+
+@media (max-width: 600px) {
+  .track-page {
+    padding: 35px 14px;
+  }
+
+  .track-heading h1 {
+    font-size: 27px;
+  }
+
+  .track-search-card,
+  .complaint-result {
+    padding: 21px;
+  }
+
+  .track-search-card form {
+    flex-direction: column;
+  }
+
+  .track-search-card button {
+    width: 100%;
+  }
+
+  .complaint-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full-width {
+    grid-column: auto;
+  }
+}
