@@ -92,7 +92,7 @@ function SubmitComplaint() {
       const formData = new FormData(e.target)
 
       const response = await fetch(
-        'http://localhost:5000/api/complaints/submit',
+        'https://smartcomplaintsystem-api.onrender.com/api/complaints/submit',
         {
           method: 'POST',
           headers: {

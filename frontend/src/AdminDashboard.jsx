@@ -47,7 +47,7 @@ function AdminDashboard() {
 
     try {
       const response = await fetch(
-        'http://localhost:5000/api/complaints/admin/all',
+        'https://smartcomplaintsystem-api.onrender.com/api/complaints/admin/all',
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -92,7 +92,7 @@ function AdminDashboard() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/complaints/admin/update/${complaintId}`,
+        `https://smartcomplaintsystem-api.onrender.com/api/complaints/admin/update/${complaintId}`,
         {
           method: 'PUT',
           headers: {
@@ -547,7 +547,7 @@ function AdminDashboard() {
 
                 <img
                   className="complaint-photo"
-                  src={`http://localhost:5000${selectedComplaint.photo}`}
+                  src={`https://smartcomplaintsystem-api.onrender.com${selectedComplaint.photo}`}
                   alt="Complaint"
                 />
               </div>

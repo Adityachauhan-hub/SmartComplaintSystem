@@ -21,7 +21,7 @@ function TrackComplaint() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/complaints/track/${encodeURIComponent(id.trim())}`
+        `https://smartcomplaintsystem-api.onrender.com/api/complaints/track/${encodeURIComponent(id.trim())}`
       )
 
       const result = await response.json()

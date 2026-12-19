@@ -32,7 +32,7 @@ function UserDashboard() {
 
       try {
         const response = await fetch(
-          'http://localhost:5000/api/complaints/my',
+          'https://smartcomplaintsystem-api.onrender.com/api/complaints/my',
           {
             headers: {
               Authorization: `Bearer ${token}`
@@ -84,7 +84,7 @@ function UserDashboard() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/complaints/my/${encodeURIComponent(complaintId)}`,
+        `https://smartcomplaintsystem-api.onrender.com/api/complaints/my/${encodeURIComponent(complaintId)}`,
         {
           method: 'DELETE',
           headers: {
